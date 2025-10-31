@@ -30,7 +30,7 @@
                                 </div>
                                 <div>
                                     <h4 class="font-semibold text-gray-900">{{ __('messages.phone') }}</h4>
-                                    <p class="text-gray-600">+504 1234-5678</p>
+                                    <p class="text-gray-600">+504 ----------</p>
                                 </div>
                             </div>
 
