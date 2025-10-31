@@ -16,6 +16,8 @@ class ContactController extends Controller
             'message' => 'required|string',
         ]);
 
+
+
         Mail::raw("Mensaje de: {$data['name']} ({$data['email']})\n\n{$data['message']}", function ($message) use ($data) {
             $message->to('projectmanager@softlogichn.com')
                 ->subject('Nuevo mensaje desde el sitio web Softlogic');
